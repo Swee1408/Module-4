@@ -11,8 +11,46 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+```
+list1 = [10, 20, 30, 40, 50]
+
+try:
+    print(list1[5])
+
+except IndexError:
+    print("You're out of list range")
+    ```
 
 ## Output
+<img width="215" height="51" alt="image" src="https://github.com/user-attachments/assets/d488695a-7a2d-418d-81f2-e1a5a65b0035" />
 
 ## Result
+# **Exception Handling in Python: Avoiding Index Errors**
+
+## **🎯 Aim**
+
+To write a Python program that handles an `IndexError` when trying to access an element beyond the available range of a list.
+
+## **🧠 Algorithm**
+
+1. Define a list named `list1`.
+2. Use a `try` block to access an invalid index.
+3. Use an `except` block to catch the `IndexError`.
+4. Print the custom error message.
+5. Display the result.
+
+## **🧾 Program**
+
+```
+list1 = [10, 20, 30, 40, 50]try:    print(list1[5])except IndexError:    print("You're out of list range")
+```
+
+## **📌 Output**
+
+```
+You're out of list range
+```
+
+## **✅ Result**
+
+Thus, the Python program to handle an `IndexError` using try-except was successfully executed and the custom error message was displayed.
